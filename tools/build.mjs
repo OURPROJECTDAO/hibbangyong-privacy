@@ -118,7 +118,7 @@ const BIZ = [
 ];
 
 /** 📢«바뀌는 내용» 상자 — 첫 줄 = 굵은 머리 · 나머지 = 문단 · «이전 방침 보기» = 같은 폴더 사본(privacy-2026-10-06.html · 이 저장소·홈페이지 둘 다 같은 이름). */
-const PREV_POLICY = 'privacy-2026-10-16.html';   // 🍎11-10 아이폰 앱 Firebase 개정 — 바로 앞 판(5판 · 10-16) 사본 · 옛 privacy-2026-10-06.html 은 그대로 둔다
+const PREV_POLICY = 'privacy-2026-11-10.html';   // 📣11-13 메타 앱 측정 개정(제14조) — 바로 앞 판(6판 · 11-10) 사본 · 옛 privacy-2026-10-06·10-16.html 은 그대로 둔다
 /** 날짜(YYYY-MM-DD)가 붙임표에서 줄바꿈되지 않게(10-15 폰 사진 «2026-/10-15») — 글자 대조는 이 감싸개를 걷고 잰다(아래 want). */
 const nwDates = (h) => h.replace(/\d{4}-\d{2}-\d{2}/g, (d) => `<span class="nw">${d}</span>`);
 function noticeHtml(lines) {
